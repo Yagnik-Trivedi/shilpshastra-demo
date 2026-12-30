@@ -1,0 +1,12 @@
+# Build output
+/build/
+/release/
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Generated knowledge graph
+/graphify-out/
+*.log
+*.log.*

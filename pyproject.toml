@@ -1,0 +1,32 @@
+[project]
+name = "shilpshastra-demo"
+version = "1.0.0"
+dependencies = [
+    "flet==0.86.1"
+]
+
+[tool.flet]
+path = "."
+assets_dir = "assets"
+# App metadata — required for Play Store / App Store publishing.
+# bundle_id must be unique; reverse-DNS style is conventional.
+product      = "Shilpshastra"
+description  = "Architectural Measurement & Nakshatra Calculator"
+org          = "com.shilpshastra"
+bundle_id    = "com.shilpshastra.demo"
+company      = "Yagnik Trivedi"
+copyright    = "Copyright © 2026 Yagnik Trivedi"
+build_number = 1
+build_version = "1.0.0"
+
+# Global fallback icon (used for web / platforms not listed below)
+icon = "assets/logo.webp"
+
+[tool.flet.windows]
+# Points to the actual .ico file present in assets/
+# NOTE: filename uses a dot separator (icon.windows.ico), not an underscore.
+icon = "assets/icon.windows.ico"
+
+[tool.flet.android]
+# Android uses the PNG logo; Flet auto-generates the adaptive icon set
+icon = "assets/icon.android.png"
